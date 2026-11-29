@@ -1,5 +1,7 @@
 # veritas-tla — a machine-checked proof for credential revocation
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/veritas-tla/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/veritas-tla)
+
 <!-- at-a-glance -->
 > **A machine-checked proof that a revoked or expired credential never verifies.**  
 > **Result:** TLC: no violation across every reachable state at two bounds; counterexamples prove each guard necessary; a cached-revocation model proves bounded staleness; trace validation replays every model state against the real Veritas verifier.  
